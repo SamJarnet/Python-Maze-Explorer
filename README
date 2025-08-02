@@ -1,0 +1,11 @@
+Breadth-First Search (BFS) traverses all nodes to find the shortest path on an unweighted maze 
+(I chose unweighted as you do not have a top down view of the maze).
+
+It uses a queue to store nodes to be visited. It dequeues a node at each step then checks if it matches the goal and marks it as visited
+It then generates all of the valid neighboring nodes as long as they are within the bounds, unvisited and are not blocked by any walls and enqueues them to be explored
+It does this until it reaches the goal and then returns the shortest path
+If it doesn't find a path it returns and empty array.
+
+In my code this algorithm is ran in the main function after the valid input from the argparse
+The path is stored in a variable named "path" and that array is printed. This is the only output of this algorithm.
+I do not store the output in a file like "shortest_path" as there is no "explore" function call to create a score from.
